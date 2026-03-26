@@ -1,0 +1,19 @@
+# Daily output files (these contain your personal briefings)
+research/briefings/*.md
+research/sources/**/*.md
+research/raw-notes/
+research/profiles/
+
+# Content drafts and published posts
+content/drafts/
+content/published/
+
+# Automation logs
+automation/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code local files
+.claude/
